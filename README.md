@@ -1,6 +1,6 @@
 # VIN Decoder Vehicle — PHP SDK
 
-[![CI](https://github.com/vindecodervehicle/php-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/vindecodervehicle/php-sdk/actions/workflows/ci.yml)
+[![CI](https://github.com/JoxMarkes/vindecodervehicle-php-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/JoxMarkes/vindecodervehicle-php-sdk/actions/workflows/ci.yml)
 [![Latest Version](https://img.shields.io/packagist/v/vindecodervehicle/php-sdk.svg)](https://packagist.org/packages/vindecodervehicle/php-sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PHP Version](https://img.shields.io/packagist/php-v/vindecodervehicle/php-sdk.svg)](https://packagist.org/packages/vindecodervehicle/php-sdk)
@@ -141,8 +141,8 @@ try {
 ## Development
 
 ```bash
-git clone https://github.com/vindecodervehicle/php-sdk.git
-cd php-sdk
+git clone https://github.com/JoxMarkes/vindecodervehicle-php-sdk.git
+cd vindecodervehicle-php-sdk
 composer install
 composer test
 ```
@@ -151,7 +151,7 @@ composer test
 
 - [API Documentation](https://vindecodervehicle.com/api/doc/)
 - [Get API Key](https://vindecodervehicle.com)
-- [Report Issues](https://github.com/vindecodervehicle/php-sdk/issues)
+- [Report Issues](https://github.com/JoxMarkes/vindecodervehicle-php-sdk/issues)
 
 ## License
 

@@ -5,8 +5,8 @@ Thank you for contributing to the VIN Decoder Vehicle PHP SDK.
 ## Development Setup
 
 ```bash
-git clone https://github.com/vindecodervehicle/php-sdk.git
-cd php-sdk
+git clone https://github.com/JoxMarkes/vindecodervehicle-php-sdk.git
+cd vindecodervehicle-php-sdk
 composer install
 composer test
 ```

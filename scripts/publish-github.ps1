@@ -2,8 +2,8 @@
 # Prerequisites: gh auth login (run once)
 
 param(
-    [string]$Owner = "vindecodervehicle",
-    [string]$Repo = "php-sdk"
+    [string]$Owner = "JoxMarkes",
+    [string]$Repo = "vindecodervehicle-php-sdk"
 )
 
 $ErrorActionPreference = "Stop"

@@ -20,10 +20,10 @@
             "homepage": "https://vindecodervehicle.com"
         }
     ],
-    "homepage": "https://github.com/vindecodervehicle/php-sdk",
+    "homepage": "https://github.com/JoxMarkes/vindecodervehicle-php-sdk",
     "support": {
-        "issues": "https://github.com/vindecodervehicle/php-sdk/issues",
-        "source": "https://github.com/vindecodervehicle/php-sdk",
+        "issues": "https://github.com/JoxMarkes/vindecodervehicle-php-sdk/issues",
+        "source": "https://github.com/JoxMarkes/vindecodervehicle-php-sdk",
         "docs": "https://vindecodervehicle.com/api/doc/"
     },
     "require": {

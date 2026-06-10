@@ -147,6 +147,15 @@ composer install
 composer test
 ```
 
+## Official SDKs
+
+| Language | Package | Repository |
+|----------|---------|------------|
+| PHP | `composer require vindecodervehicle/php-sdk` | [vindecodervehicle-php-sdk](https://github.com/JoxMarkes/vindecodervehicle-php-sdk) |
+| Python | `pip install vindecodervehicle-sdk` | [vindecodervehicle-python-sdk](https://github.com/JoxMarkes/vindecodervehicle-python-sdk) |
+| Node.js | `npm install @vindecodervehicle/sdk` | [vindecodervehicle-node-sdk](https://github.com/JoxMarkes/vindecodervehicle-node-sdk) |
+| JavaScript | `npm install @vindecodervehicle/browser` | [vindecodervehicle-js-sdk](https://github.com/JoxMarkes/vindecodervehicle-js-sdk) |
+
 ## Links
 
 - [API Documentation](https://vindecodervehicle.com/api/doc/)
